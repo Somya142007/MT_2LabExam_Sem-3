@@ -1,0 +1,14 @@
+
+{
+  "name": "mt2-labexam",
+  "version": "1.0.0",
+  "description": "Cinema Ticket Booking Application",
+  "main": "expressApp.js",
+  "type": "module",
+  "scripts": {
+    "start": "node expressApp.js"
+  },
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
